@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "9547606c087e9df7899882da",
+  "owner": "geubjhv",
+  "repo": "page-69e466fe3610fb90f1f5c934",
+  "title": "clash节点",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "69e466fe3610fb90f1f5c934",
+      "a": "clash节点",
+      "b": "",
+      "entity": "clash节点",
+      "brand": "clash节点",
+      "separator": "",
+      "path": "index.html",
+      "hash": "0a2bf8164af5f341737de22e6e3965e314c8e52db19746b1c0243e465e60f48c",
+      "content": {
+        "keyword1": "clash节点",
+        "keyword2": "",
+        "primary_entity": "clash节点",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "clash节点提供高质量机场订阅和VPN加速服务，支持客户端下载和官方下载地址。享受高速稳定的节点加速体验。",
+          "AI_DESCRIPTION": "clash节点提供高质量机场订阅和VPN加速服务，支持客户端下载和官方下载地址。享受高速稳定的节点加速体验。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            margin: 0;\n            padding: 0;\n            background: #f5f5f5;\n            color: #333;\n            line-height: 1.6;\n        }\n        header {\n            background: linear-gradient(135deg, #6b5b95, #8a6fc4);\n            color: white;\n            padding: 1rem 0;\n        }\n        nav {\n            max-width: 1200px;\n            margin: 0 auto;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            padding: 0 1rem;\n        }\n        .logo {\n            font-size: 1.5rem;\n            font-weight: bold;\n            letter-spacing: 2px;\n        }\n        .nav-links {\n            display: flex;\n            gap: 2rem;\n        }\n        a {\n            color: white;\n            text-decoration: none;\n            font-weight: 500;\n            transition: opacity 0.3s;\n        }\n        a:hover {\n            opacity: 0.8;\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 0 1rem;\n        }\n        section {\n            margin: 3rem 0;\n            padding: 2rem;\n            background: white;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);\n        }\n        h1 {\n            color: #6b5b95;\n            text-align: center;\n            margin-bottom: 1.5rem;\n            font-size: 2.2rem;\n        }\n        h2 {\n            color: #6b5b95;\n            margin-bottom: 1.5rem;\n            font-size: 1.8rem;\n            border-bottom: 3px solid #e0e0e0;\n            padding-bottom: 0.5rem;\n        }\n        .intro p {\n            font-size: 1.1rem;\n            margin-bottom: 1rem;\n            text-align: center;\n        }\n        .plans {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\n            gap: 1.5rem;\n        }\n        .card {\n            background: white;\n            border: 2px solid #e0e0e0;\n            border-radius: 10px;\n            padding: 1.8rem;\n            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);\n            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);\n        }\n        .card:hover {\n            transform: translateY(-8px);\n            box-shadow: 0 12px 25px rgba(139, 92, 246, 0.15);\n        }\n        .card.featured {\n            border-color: #6b5b95;\n            position: relative;\n        }\n        .card.featured::before {\n            content: \"★ 推荐\"\n;\n            position: absolute;\n            top: -12px;\n            right: 24px;\n            background: #6b5b95;\n            color: white;\n            padding: 6px 18px;\n            border-radius: 30px;\n            font-size: 0.85rem;\n            font-weight: bold;\n            box-shadow: 0 4px 10px rgba(0,0,0,0.1);\n        }\n        .card h3 {\n            color: #6b5b95;\n            font-size: 1.5rem;\n            margin-bottom: 0.8rem;\n        }\n        .card p {\n            color: #666;\n            margin: 0.5rem 0 1.2rem;\n            font-size: 1.05rem;\n        }\n        .features {\n            list-style: none;\n            padding: 0;\n        }\n        .features li {\n            padding: 0.75rem 0;\n            position: relative;\n            padding-left: 2rem;\n            font-size: 1rem;\n        }\n        .features li:before {\n            content: \"✓\";\n            position: absolute;\n            left: 0;\n            color: #6b5b95;\n            font-weight: bold;\n        }\n        .faq-section {\n            background: #f8f9fa;\n        }\n        details {\n            margin-bottom: 1.25rem;\n            background: white;\n            border-radius: 8px;\n            overflow: hidden;\n            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);\n        }\n        summary {\n            padding: 1.1rem 1.5rem;\n            font-weight: 600;\n            color: #6b5b95;\n            cursor: pointer;\n            font-size: 1.1rem;\n            list-style: none;\n        }\n        summary::-webkit-details-marker {\n            display: none;\n        }\n        .answer {\n            padding: 0 1.5rem 1.5rem;\n            color: #555;\n            font-size: 1.02rem;\n        }\n        footer {\n            background: #333;\n            color: #ddd;\n            padding: 2rem 0;\n            text-align: center;\n            font-size: 0.95rem;\n        }\n        .footer-links {\n            margin-top: 1rem;\n        }\n        .footer-links a {\n            color: #6b5b95;\n            text-decoration: none;\n            margin: 0 1.2rem;\n        }\n        @media (max-width: 768px) {\n            .plans {\n                grid-template-columns: 1fr;\n                gap: 1rem;\n            }\n            h1 {\n                font-size: 1.8rem;\n            }\n            section {\n                padding: 1.5rem;\n            }\n        }\n    </style>\n\n\n    <header>\n        <nav>\n            <div class=\"logo\">clash节点</div>\n            <div class=\"nav-links\">\n                <a href=\"#intro\">首页</a>\n                <a href=\"#plans\">套餐</a>\n                <a href=\"#faq\">FAQ</a>\n            </div>\n        </nav>\n    </header>\n    <main>\n        <section id=\"intro\">\n            <h1>clash节点</h1>\n            <div class=\"intro\">\n                <p>clash节点是专业的机场订阅与VPN加速服务，提供稳定高速的Clash节点。无论个人科学上网还是企业团队部署，都能找到最优方案。</p>\n                <p>使用场景包括流媒体解锁（Netflix、YouTube、Disney+等）、游戏加速优化、稳定科学上网及日常网络加速。</p>\n            </div>\n        </section>\n        <section id=\"plans\">\n            <h2>套餐方案</h2>\n            <div class=\"plans\">\n                <div class=\"card\">\n                    <h3>基础版</h3>\n                    <p>¥15/月 | 按年付仅需 ¥150/年</p>\n                    <ul class=\"features\">\n                        <li>每月 100GB 极速流量</li>\n                        <li>支持 3 台设备同时在线</li>\n                        <li>解锁基础流媒体</li>\n                        <li>普通线路节点池</li>\n                    </ul>\n                </div>\n                <div class=\"card featured\">\n                    <h3>旗舰版</h3>\n                    <p>¥35/月 | 按年付仅需 ¥350/年</p>\n                    <ul class=\"features\">\n                        <li>每月 300GB 极速流量</li>\n                        <li>支持 5 台设备同时在线</li>\n                        <li>全节点原生流媒体解锁</li>\n                        <li>IPLC 专线游戏加速优化</li>\n                        <li>7x24 优先工单支持</li>\n                    </ul>\n                </div>\n                <div class=\"card\">\n                    <h3>团队版</h3>\n                    <p>¥85/月 | 按年付仅需 ¥850/年</p>\n                    <ul class=\"features\">\n                        <li>每月 1000GB 极速流量</li>\n                        <li>支持 20 台设备同时在线</li>\n                        <li>VIP 专属高带宽节点</li>\n                        <li>支持企业定制路由</li>\n                        <li>专属客户经理服务</li>\n                    </ul>\n                </div>\n            </div>\n        </section>\n        <section id=\"operation\">\n            <h2>操作说明</h2>\n            <p>1. 选择套餐完成支付，获得专属订阅链接。</p>\n            <p>2. 下载Clash客户端（支持Windows、macOS、iOS、Android）。</p>\n            <p>3. 在客户端中导入订阅链接并选择节点。</p>\n            <p>4. 连接服务器即可享受高速加速。</p>\n            <p>5. 支持订阅更新、节点切换及流量监控。</p>\n        </section>\n        <section id=\"faq\" class=\"faq-section\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>什么是Clash节点？</summary>\n                <div class=\"answer\">Clash节点是基于Clash协议的高速代理节点，提供机场订阅、VPN加速及流媒体解锁服务。</div>\n            </details>\n            <details>\n                <summary>如何订阅Clash节点？</summary>\n                <div class=\"answer\">选择套餐后完成支付，即可获取订阅链接，立即导入客户端使用。</div>\n            </details>\n            <details>\n                <summary>支持哪些设备？</summary>\n                <div class=\"answer\">支持Windows、macOS、iOS、Android等多平台客户端，同时在线设备数量按套餐而定。</div>\n            </details>\n            <details>\n                <summary>节点质量如何？</summary>\n                <div class=\"answer\">所有节点经过严格测试，提供高速稳定线路，优先保障流媒体解锁和游戏加速。</div>\n            </details>\n            <details>\n                <summary>如何联系客服？</summary>\n                <div class=\"answer\">7x24在线工单支持，旗舰版及以上套餐提供专属客户经理服务。</div>\n            </details>\n        </section>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n    <footer>\n        <p>© 2024 clash节点 | 官方下载地址在页面操作说明中</p>\n        <div class=\"footer-links\">\n            <a href=\"#plans\">套餐方案</a>\n            <a href=\"#faq\">常见问题</a>\n        </div>\n    </footer>\n\n",
+          "hash": "d266bd3782b3982ff9abf80f4b2bd29a8ef8462385bba50aa3fe89e7e8a179d8",
+          "seo": {
+            "title": "clash节点 - 机场订阅 VPN加速器 客户端下载 | 官方下载",
+            "keywords": "clash节点,机场订阅,vpn加速器,客户端下载,clash节点订阅,官方下载",
+            "description": "clash节点提供高质量机场订阅和VPN加速服务，支持客户端下载和官方下载地址。享受高速稳定的节点加速体验。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "pmtxctx.cn",
+    "host": "p-73325820ee.pmtxctx.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "e447a0279240827f6f3a2d33aed1256476855c355f8dd5f807096ce466629ddc",
+    "sitemap.xml": "31ea863856f50ecf4b97f17fc514d07472dda5777f473a3a79d8775b9d71f962",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c04392bb8c145ac9db41fb4f11f0a5efc2668f0596f03d07e64963c6b58fb800",
+    "robots.txt": "965d2c669c2f7c1b6b52b7d6730eca16233e997e937b983dee7fc966cb999a69",
+    "0c9c1bb4a4597aa067c911f3e1834df0.txt": "c1b84d62d0086d8da521114835823e4b3c939efbaa7c3430f1e121944ae6b456"
+  },
+  "revision": "811fa462fdcca9e1ff40480572c0b1d141accaeebeacba7f5b709e608d08f284"
+}
